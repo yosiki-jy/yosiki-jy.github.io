@@ -1,0 +1,164 @@
+/* Both green cross rails follow the image, independent of the controls. */
+@font-face {
+  font-family:"Chakra Petch";
+  src:url("fonts/chakra-petch.woff2") format("woff2");
+  font-weight:400;
+  font-display:swap;
+}
+@font-face {
+  font-family:Rajdhani;
+  src:url("fonts/rajdhani.woff2") format("woff2");
+  font-weight:400;
+  font-display:swap;
+}
+:root {
+  --glass:#050403;
+  --rim-line:#ac421d;
+  --red:#ac1820;
+  --gold:#ff9e3a;
+  --mint:#89e496;
+  --lime:#a5d46e;
+  --signal:#8ae59a;
+  --instrument:"Chakra Petch",var(--cond);
+}
+.surface::after {
+  background:repeating-linear-gradient(0deg,#0702021b 0 1px,transparent 1px 3.3px);
+}
+.viewer-head h2,.standby,.graph-content h2 {
+  flex:none;
+  clip-path:none;
+  font-weight:400;
+  font-family:var(--display);
+  border:max(1px,.102em) solid currentColor;
+  border-radius:.235em;
+  letter-spacing:-.025em;
+  line-height:1.16;
+  color:#ffa13f;
+  background:#170602;
+  white-space:nowrap;
+  filter:drop-shadow(0 0 .12em #f8802545);
+}
+.viewer-head h2 {
+  width:5.7em;
+  height:1.4em;
+  padding:0;
+  font-size:max(12px,1.14cqw);
+}
+.source {color:#ffad4c}
+.viewer-guide {
+  flex:1 1 0;
+  min-width:0;
+  pointer-events:none;
+  display:flex;
+  align-items:center;
+  margin:0 1.9cqw 0 1.08cqw;
+  gap:1.2cqw;
+  color:#78d68b;
+  font:400 max(10px,.759cqw)/1 var(--instrument);
+  letter-spacing:.025em;
+  white-space:nowrap;
+}
+.viewer-guide svg {
+  flex:1 1 0;
+  min-width:0;
+  height:clamp(10px,.98cqw,32px);
+}
+.viewer-guide path {vector-effect:non-scaling-stroke}
+.fps {font-variant-numeric:tabular-nums}
+.viewer[data-empty] .fps {display:none}
+.viewer-head .standby {
+  font:400 max(10px,.92cqw)/1.1 var(--instrument);
+  height:1.47em;
+  padding-inline:.47em;
+  background:transparent;
+  color:var(--mint);
+  box-shadow:0 0 .29em #7ed36c30;
+  border-width:max(1px,.078em);
+  letter-spacing:-.01em;
+}
+.standby::before {width:.41em;height:.41em}
+.clock {margin-left:1.73cqw;flex:none}
+.screen {overflow:visible}
+.viewer:not(:fullscreen,.solo) .screen::after {
+  content:"";
+  position:absolute;
+  /* The active 1045 x 588 region starts 43 units from the left and 8 from the top. */
+  inset:calc(-800% / 588) calc(-3800% / 1045) calc(-800% / 588) calc(-4300% / 1045);
+  background:url("media/reticle.svg") center / 100% 100% no-repeat;
+  pointer-events:none;
+}
+.contact a {
+  font-family:var(--instrument);
+  font-weight:400;
+  letter-spacing:0;
+}
+.contact a svg {width:1.05em}
+.properties {
+  --gold:#f5a138;
+  --mint:#70d67a;
+  --lime:#93d76b;
+  color:var(--gold);
+}
+.name-strip {background:#c00614}
+.graph-content h2 {
+  font-size:max(13px,1.085cqw);
+  padding:.05em .5em .1em;
+}
+.graph-content p {color:#83bf79;letter-spacing:-.022em}
+.graph-content p i {opacity:.72}
+.graph-content p kbd {
+  display:inline-block;
+  padding:0 .29em .06em;
+  margin-inline:2px;
+  font:600 1em/1 var(--cond);
+  border:1px solid currentColor;
+}
+.read {--trace:#968043;--node-ink:#480807}
+[data-selected] .read {--trace:var(--signal);--node-ink:#902016}
+.read b {
+  color:#ffbb6d;
+  font-family:Rajdhani,var(--cond);
+  font-weight:400;
+  letter-spacing:.07em;
+}
+.read h3 {top:61%}
+.read .face::after {
+  content:"";
+  position:absolute;
+  top:8%;
+  left:2.7%;
+  width:1.6%;
+  height:25%;
+  background:#e99032;
+}
+[data-selected] .read .face::after {background:var(--signal)}
+.destination {--node-ink:#11442c}
+.destination .face {color:#bdf4a8}
+.destination span {background:#2b723e}
+.signal-pulse {pointer-events:none;color:#a1fc98;filter:drop-shadow(0 0 3px #92fc79)}
+.signal-pulse .spark {fill:#f5ffcc}
+.signal-pulse .trail {stroke:currentColor;stroke-width:2;stroke-dasharray:3.2 .8;fill:none}
+.signal-pulse .rays {stroke:currentColor;stroke-width:.85;fill:none}
+
+@container patch (min-width:780px) {
+  .read b {font-size:max(10.5px,min(var(--slot)*.063,var(--node)*.22))}
+  .graph-content p {font-size:max(11px,.922cqw)}
+}
+@media (min-width:771px) and (aspect-ratio > 1/1) {
+  .contact {font-size:max(10.5px,.976cqw)}
+}
+@container work (max-width:1000px) {
+  .viewer-guide {margin-inline:1.15cqw}
+}
+@container work (max-width:750px) {
+  .viewer-guide .fps {display:none}
+}
+@media (max-width:770px), (max-aspect-ratio:1/1) {
+  .viewer-head h2 {font-size:clamp(11px,2.98cqw,15px)}
+  .viewer-head .standby {font-size:clamp(9px,2.48cqw,12px)}
+  .contact {font-size:clamp(9px,2.84cqw,14px)}
+  .graph-content h2 {font-size:clamp(12px,3.14cqw,17px)}
+}
+@media (max-width:480px) {
+  .viewer-guide svg {height:8px}
+}

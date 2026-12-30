@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050403">
+  <meta name="referrer" content="no-referrer">
+  <title>Woo Jong Yo — Portfolio</title>
+  <meta name="description" content="Woo Jong Yo · Movie + Cinematic Reel, Commercial Reel, AI Film, AI R&amp;D">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="reticle.css">
+</head>
+<body>
+  <main class="frame" aria-label="Woo Jong Yo portfolio">
+    <div class="surface">
+      <section class="viewer" tabindex="0" aria-labelledby="viewer-title">
+        <header class="viewer-head">
+          <h2 id="viewer-title">VIEWER 1</h2>
+          <label class="source"><select aria-label="Viewer input"><option value="1">1 / READ 1</option></select><svg viewBox="0 0 16 10" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg></label>
+          <div class="viewer-guide" aria-hidden="true">
+            <svg viewBox="0 0 442 18" preserveAspectRatio="none">
+              <defs>
+                <path id="guide-segment" d="M0 2v14M13.3 6v6M26.6 6v6M39.9 6v6M53.2 2v14M66.5 6v6M79.8 6v6M93.1 6v6" stroke="#518451"/>
+                <path id="guide-cross" d="M-8 9h6m4 0h6M0 1v6m0 4v6M-.8 9H.8" stroke="#88ebae" stroke-width="1.5"/>
+              </defs>
+              <path d="M7 9H435" stroke="#3b683b"/>
+              <use href="#guide-segment" x="8"/><use href="#guide-segment" x="114.4"/>
+              <use href="#guide-segment" x="220.8"/><use href="#guide-segment" x="327.2"/>
+              <use href="#guide-cross" x="8"/><use href="#guide-cross" x="114.4"/>
+              <use href="#guide-cross" x="220.8"/><use href="#guide-cross" x="327.2"/>
+              <use href="#guide-cross" x="433.6"/>
+            </svg>
+            <span class="fps"></span>
+          </div>
+          <span class="standby" role="status">STANDBY</span>
+          <svg class="clock" viewBox="0 0 222 54" aria-label="00:00:00" role="img">
+            <path d="M72 15h4.6v5H72z M72 34h4.6v5H72z M150 15h4.6v5H150z M150 34h4.6v5H150z"/>
+          </svg>
+        </header>
+        <figure class="screen">
+          <video class="film" playsinline preload="metadata" loop aria-label="Movie + Cinematic Reel"></video>
+          <div class="empty-state" hidden><strong>NO INPUT</strong></div>
+          <button type="button" class="picture-action" aria-label="Play video" aria-keyshortcuts="Space"></button>
+        </figure>
+        <div class="transport" role="group" aria-label="Playback">
+          <button type="button" class="play" aria-label="Play" aria-keyshortcuts="Space"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3L21 12L5.5 21Z"/></svg></button>
+          <span class="elapsed">00:00</span>
+          <div class="ruler">
+            <input type="range" min="0" max="8" value="0" step="0.001" aria-label="Seek" aria-keyshortcuts="ArrowLeft ArrowRight">
+            <div class="intervals" aria-hidden="true"><span>00</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div>
+          </div>
+          <span class="length">00:08</span>
+          <div class="volume">
+            <button type="button" class="speaker" aria-label="Volume" aria-expanded="false" aria-controls="mixer"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M1.7 8.2H6L11.6 3.5V20.5L6 15.8H1.7Z"/>
+              <path d="M14.4 8a5.25 5.25 0 0 1 0 8 M17.4 4.6a9.2 9.2 0 0 1 0 14.8" stroke="currentColor" stroke-width="1.76" stroke-linecap="square" fill="none"/>
+              <path class="crossed" d="M15 8.6l6.8 6.8M21.8 8.6l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg></button>
+            <div class="mixer" id="mixer" role="group" aria-label="Volume" hidden>
+              <div class="mixer-face">
+                <label for="loudness">VOLUME</label>
+                <span class="scale"><input type="range" min="0" max="100" step="1" value="75" id="loudness"></span>
+                <output for="loudness">75%</output>
+                <button class="mute" type="button" aria-pressed="false" aria-keyshortcuts="M">MUTE</button>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="loop" aria-label="Loop" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V8C4 6 5 5 7 5H20L17 2M17 8L20 5M20 14V16C20 18 19 19 17 19H4L7 22M7 16L4 19"/></svg></button>
+          <button type="button" class="full" aria-label="Fullscreen" ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4H9M15 4H21V9M21 15V20H15M9 20H3V15"/></svg></button>
+        </div>
+      </section>
+
+      <nav class="contact" aria-label="Contact">
+        <a href="https://www.instagram.com/yosiki_jy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @yosiki_jy (opens in a new window)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.1"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.3" r="1.15" fill="currentColor" stroke="none"/></svg>@yosiki_jy
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=wboys2077%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Compose in Gmail to wboys2077@gmail.com (opens in a new window)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.5H22V19.5H2ZM2 5L12 13L22 5"/></svg>wboys2077@gmail.com
+        </a>
+      </nav>
+
+      <aside class="properties" aria-labelledby="properties-title">
+        <h1 class="name-strip" aria-label="Woo Jong Yo · Portfolio">
+          <svg viewBox="0 0 106 563" preserveAspectRatio="none" aria-hidden="true">
+            <g class="name-tape" text-anchor="middle" fill="#140202">
+              <g id="identity">
+                <text transform="translate(29 281.5) rotate(90)" font-size="69.5652" textLength="501" lengthAdjust="spacingAndGlyphs">WOO JONG YO</text>
+                <circle cx="53" cy="563" r="7"/>
+                <text transform="translate(29 844.5) rotate(90)" font-size="69.5652" textLength="477" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text>
+                <circle cx="53" cy="1126" r="7"/>
+              </g>
+              <use href="#identity" y="-1126"/>
+            </g>
+          </svg>
+        </h1>
+        <div class="readout" aria-live="polite">
+          <header><h2 id="properties-title">PROPERTIES</h2><span>READ 1</span></header>
+          <h3 class="title-plate">
+            <svg viewBox="0 0 349 218" role="img" aria-label="Movie + Cinematic Reel">
+              <path d="M0 0H323L349 26V218H26L0 192Z" fill="#df5b23"/>
+              <text x="15.4" y="69" font-size="78.2609" textLength="245" lengthAdjust="spacingAndGlyphs">MOVIE +</text>
+              <text x="15.4" y="133.5" font-size="78.2609" textLength="318" lengthAdjust="spacingAndGlyphs">CINEMATIC</text>
+              <text x="15.4" y="198" font-size="78.2609" textLength="157" lengthAdjust="spacingAndGlyphs">REEL</text>
+            </svg>
+          </h3>
+          <dl class="credits"></dl>
+        </div>
+      </aside>
+
+      <section class="graph" aria-labelledby="graph-title">
+        <div class="graph-content">
+          <header>
+            <h2 id="graph-title">NODE GRAPH</h2>
+            <p lang="ko" aria-live="polite">Read 선택 후 <kbd>1</kbd> 키 <i>/</i> Read 하단에서 Viewer 상단으로 드래그</p>
+          </header>
+          <div class="stage" tabindex="0" aria-label="Node graph">
+            <div class="world">
+              <svg class="wiring" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+              <div class="branches">
+            <div class="branch">
+              <div class="read" role="button" tabindex="0" aria-pressed="true" data-read="0">
+                <div class="face">
+                  <b>READ 1</b>
+                  <h3>MOVIE +<br>CINEMATIC REEL</h3>
+                  <img class="thumb" alt="" draggable="false">
+                </div>
+                <span class="outlet" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="branch">
+              <div class="read" role="button" tabindex="0" aria-pressed="false" data-read="1">
+                <div class="face">
+                  <b>READ 2</b>
+                  <h3>COMMERCIAL<br>REEL</h3>
+                  <img class="thumb" alt="" draggable="false">
+                </div>
+                <span class="outlet" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="branch">
+              <div class="read" role="button" tabindex="0" aria-pressed="false" data-read="2">
+                <div class="face">
+                  <b>READ 3</b>
+                  <h3>AI FILM</h3>
+                  <img class="thumb" alt="" draggable="false">
+                </div>
+                <span class="outlet" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="branch">
+              <div class="read" role="button" tabindex="0" aria-pressed="false" data-read="3">
+                <div class="face">
+                  <b>READ 4</b>
+                  <h3>AI R&amp;D</h3>
+                  <img class="thumb" alt="" draggable="false">
+                </div>
+                <span class="outlet" aria-hidden="true"></span>
+              </div>
+            </div>
+          <div class="destination" role="button" tabindex="0" aria-label="Viewer 1" aria-pressed="false">
+                <div class="face">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12Q12 -1 23 12Q12 25 1 12Z"/><circle cx="12" cy="12" r="4.2"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+                  <strong>VIEWER 1</strong>
+                </div>
+                <div class="inlets"></div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="media/clips.js"></script>
+  <script src="reels.js"></script>
+  <script src="player.js"></script>
+  <script src="graph.js"></script>
+  <script>
+    for (const link of document.querySelectorAll('.contact a')) {
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+        if (screen.availWidth < 760 || screen.availHeight < 520) return
+
+        const width = Math.min(1100, Math.round(screen.availWidth * .9))
+        const height = Math.min(880, Math.round(screen.availHeight * .86))
+        const left = screenX + Math.max(0, Math.round((outerWidth - width) / 2))
+        const top = screenY + Math.max(0, Math.round((outerHeight - height) / 2))
+        // Keep the native _blank link if the browser declines the separate window.
+        const popup = window.open('', '_blank', `popup,width=${width},height=${height},left=${left},top=${top}`)
+        if (!popup) return
+        popup.opener = null
+        popup.location.replace(link.href)
+        event.preventDefault()
+      })
+    }
+  </script>
+</body>
+</html>

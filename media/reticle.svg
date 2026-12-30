@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1126 604" preserveAspectRatio="none" fill="none">
+  <defs>
+    <path id="cross" stroke="#79cf82" stroke-width="1.2" d="M7 0h4.8m2.4 0H19M13 -6v4.8m0 2.4V6M12.2 0h1.6"/>
+    <g id="index">
+      <use href="#cross"/>
+      <path d="M-2 -7V7M3 -5V5M21 0H28" stroke="#78d68b" stroke-width="1.4"/>
+    </g>
+    <g id="rail">
+      <path d="M0 0V588" stroke="#58ae70" stroke-width="1.6"/>
+      <use href="#index"/><use href="#cross" y="73.375"/>
+      <use href="#index" y="146.75"/><use href="#cross" y="220.125"/>
+      <use href="#index" y="293.5"/><use href="#cross" y="366.875"/>
+      <use href="#index" y="440.25"/><use href="#cross" y="513.625"/>
+      <use href="#index" y="587"/>
+    </g>
+  </defs>
+  <g transform="translate(0 8)">
+    <use href="#rail" transform="translate(37 0) scale(-1 1)"/>
+    <use href="#rail" x="1094"/>
+    <g transform="translate(43 0)">
+      <path d="M23 1H1V23M1022 1H1044V23M1 565V587H23M1044 565V587H1022" stroke="#9fe199" stroke-width="2.6"/>
+      <path d="M516.5 1h4m4 0h4M522.5 -5v4m0 4v4M516.5 587h4m4 0h4M522.5 581v4m0 4v4" stroke="#78d68b" stroke-width="1.5"/>
+      <path d="M-2 287L8 294L-2 301Z M1046 287L1036 294L1046 301Z" fill="#88ebae"/>
+    </g>
+  </g>
+</svg>

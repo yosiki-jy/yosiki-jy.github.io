@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="858" height="534" viewBox="0 0 858 534">
+  <defs>
+    <g id="cross" fill="#6ad88b">
+      <path d="M-15 0h10m10 0h10M0 5v10M0-5v-10" stroke="#6ad88b" stroke-width="1.7" opacity=".24"/>
+      <path d="M-1-1h2v2h-2z" opacity=".28"/>
+    </g>
+    <g id="x"><use href="#cross" transform="rotate(45)"/></g>
+  </defs>
+  <g transform="translate(35 21)"><use href="#x" x="0"/><use href="#cross" x="143"/><use href="#cross" x="286"/><use href="#x" x="429"/><use href="#cross" x="572"/><use href="#cross" x="715"/></g>
+  <g transform="translate(106.5 110)"><use href="#cross" x="0"/><use href="#cross" x="143"/><use href="#x" x="286"/><use href="#cross" x="429"/><use href="#cross" x="572"/><use href="#x" x="715"/></g>
+  <g transform="translate(35 199)"><use href="#cross" x="0"/><use href="#x" x="143"/><use href="#cross" x="286"/><use href="#cross" x="429"/><use href="#x" x="572"/><use href="#cross" x="715"/></g>
+  <g transform="translate(106.5 288)"><use href="#x" x="0"/><use href="#cross" x="143"/><use href="#cross" x="286"/><use href="#x" x="429"/><use href="#cross" x="572"/><use href="#cross" x="715"/></g>
+  <g transform="translate(35 377)"><use href="#cross" x="0"/><use href="#cross" x="143"/><use href="#x" x="286"/><use href="#cross" x="429"/><use href="#cross" x="572"/><use href="#x" x="715"/></g>
+  <g transform="translate(106.5 466)"><use href="#cross" x="0"/><use href="#x" x="143"/><use href="#cross" x="286"/><use href="#cross" x="429"/><use href="#x" x="572"/><use href="#cross" x="715"/></g>
+</svg>
